@@ -1,0 +1,16 @@
+{
+  "name": "dragonas-steam",
+  "version": "1.0.0",
+  "description": "Dragonas por las Vocaciones STEAM - Website",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Static site - open index.html in browser'",
+    "build": "echo 'Static site build'"
+  },
+  "keywords": ["steam", "education", "dragonas"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
