@@ -24,6 +24,7 @@
   <link rel="preload" href="assets/fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/dist/dragonas.css">
+  <link rel="stylesheet" href="assets/dist/fotos.css">
   <script type="module" src="assets/js/main.js"></script>
 </head>
 <body>
@@ -139,16 +140,10 @@
           <button type="button" class="btn btn--pending btn--pending-light" disabled data-pending="Nosotras: página en preparación (fase VIS-04)."><span class="btn__label">Conoce más sobre el proyecto</span> <span class="btn__state"><svg class="icon icon--clock-3 btn__state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /><path d="M12 6v6h4" /></svg>Próximamente</span></button>
         </div>
       </div>
-      <figure class="about__figure" data-reveal>
-        <div class="placeholder placeholder--wing">
-          <div class="placeholder__inner">
-            <svg class="icon icon--camera placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></svg>
-            <span class="placeholder__label">Fotografía pendiente</span>
-          </div>
-        </div>
-        <figcaption class="about__caption">Espacio para una fotografía auténtica del equipo o de una actividad, con autorización de publicación.</figcaption>
+      <div class="about__figure about__figure--photo" data-reveal>
+        <figure class="photo about__photo" data-photo="ANX-03"><img class="photo__img" src="assets/media/fotos/fundadoras-960.webp" srcset="assets/media/fotos/fundadoras-480.webp 480w, assets/media/fotos/fundadoras-960.webp 960w, assets/media/fotos/fundadoras-1440.webp 1440w" sizes="(min-width: 1024px) 40vw, (min-width: 720px) 60vw, 92vw" width="1440" height="1080" alt="Tres fundadoras de Dragonas por las Vocaciones STEAM. Dos sostienen un reconocimiento." loading="lazy" decoding="async"><figcaption class="photo__caption"><span class="photo__text">Fundadoras de Dragonas por las Vocaciones STEAM.</span><span class="photo__credit">Crédito fotográfico por confirmar</span></figcaption></figure>
         <span class="about__stamp" aria-hidden="true"><svg class="icon icon--sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></svg></span>
-      </figure>
+      </div>
     </div>
     <ul class="pillars" role="list"><li class="pillar" data-reveal style="--d:0">
         <span class="pillar__num">01</span>
@@ -364,46 +359,54 @@
     <div class="events__board" data-reveal>
       <div class="tabs" data-tabs>
         <div class="tabs__list" aria-label="Filtrar eventos" hidden>
-          <button class="tabs__tab" type="button" id="tab-proximos" aria-controls="panel-proximos">Próximos <span class="tabs__count">0</span></button>
-          <button class="tabs__tab" type="button" id="tab-realizados" aria-controls="panel-realizados">Realizados <span class="tabs__count">0</span></button>
+          <button class="tabs__tab" type="button" id="tab-proximos" aria-controls="panel-proximos">Próximos <span class="tabs__count">1</span></button>
+          <button class="tabs__tab" type="button" id="tab-realizados" aria-controls="panel-realizados">Realizados <span class="tabs__count">1</span></button>
         </div>
         <div class="tabs__panel" id="panel-proximos">
           <h3 class="tabs__fallback-title">Próximos</h3>
-          <div class="empty-state">
-    <div class="empty-state__art" aria-hidden="true">
-      <svg viewBox="0 0 160 140">
-        <rect class="es-card" x="22" y="26" width="104" height="96" rx="14"/>
-        <path class="es-top" d="M22 52h104"/>
-        <path class="es-ring" d="M50 16v22M98 16v22"/>
-        <circle class="es-dot" cx="52" cy="76" r="5"/><circle class="es-dot" cx="74" cy="76" r="5"/><circle class="es-dot es-dot--on" cx="96" cy="76" r="5"/>
-        <circle class="es-dot" cx="52" cy="98" r="5"/><circle class="es-dot" cx="74" cy="98" r="5"/>
-        <path class="es-spark" d="M136 18l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
-        <path class="es-orbit" d="M8 112c30 22 110 26 146-6"/>
-      </svg>
+          <article class="ticket" aria-label="Hopper 120: Mujeres que programan a México">
+    <div class="ticket__stub">
+      <span class="ticket__weekday">Vie</span>
+      <span class="ticket__day">11</span>
+      <span class="ticket__month">Dic</span>
     </div>
-    <h3 class="empty-state__title">Pronto anunciaremos nuevas fechas</h3>
-    <p class="empty-state__text">Todavía no hay eventos publicados. Mientras tanto, tu escuela o institución puede invitarnos a realizar una actividad.</p>
-    <a class="btn btn--secondary" href="#contacto"><span>Invítanos a tu escuela</span><svg class="icon icon--arrow-down btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg></a>
-  </div>
+    <div class="ticket__body">
+      <div class="ticket__tags">
+        <span class="tag tag--green">Participación</span>
+        <span class="tag">Próximamente</span>
+      </div>
+      <h3 class="ticket__title"><a class="ticket__link" href="eventos/hopper-120/">Hopper 120: Mujeres que programan a México</a></h3>
+      <ul class="ticket__meta" role="list">
+        <li><svg class="icon icon--clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg><span>9:30 a. m. (hora de Ciudad de México)</span></li>
+        <li><svg class="icon icon--map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span>Senado de la República, Ciudad de México</span></li>
+      </ul>
+      <p class="ticket__excerpt">Más de 30 comunidades de mujeres en tecnología de México y Latinoamérica se reunirán para conmemorar los 120 años del nacimiento de Grace Hopper. La convocatoria anuncia el lanzamiento de la Ruta Hopper al cierre. Dragonas por las Vocaciones STEAM aparece entre las comunidades aliadas.</p>
+      <p class="ticket__more">Más información <svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></p>
+    </div>
+  </article>
         </div>
         <div class="tabs__panel" id="panel-realizados">
           <h3 class="tabs__fallback-title">Realizados</h3>
-          <div class="empty-state">
-    <div class="empty-state__art" aria-hidden="true">
-      <svg viewBox="0 0 160 140">
-        <rect class="es-card" x="22" y="26" width="104" height="96" rx="14"/>
-        <path class="es-top" d="M22 52h104"/>
-        <path class="es-ring" d="M50 16v22M98 16v22"/>
-        <circle class="es-dot" cx="52" cy="76" r="5"/><circle class="es-dot" cx="74" cy="76" r="5"/><circle class="es-dot es-dot--on" cx="96" cy="76" r="5"/>
-        <circle class="es-dot" cx="52" cy="98" r="5"/><circle class="es-dot" cx="74" cy="98" r="5"/>
-        <path class="es-spark" d="M136 18l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
-        <path class="es-orbit" d="M8 112c30 22 110 26 146-6"/>
-      </svg>
+          <article class="ticket" aria-label="La tarjeta de Katya en un CBT de la zona">
+    <div class="ticket__stub">
+      <span class="ticket__weekday">Jue</span>
+      <span class="ticket__day">3</span>
+      <span class="ticket__month">Dic</span>
     </div>
-    <h3 class="empty-state__title">El archivo de eventos está por comenzar</h3>
-    <p class="empty-state__text">Cuando se publiquen las primeras actividades, aquí quedará su memoria con fotografías y resúmenes.</p>
-    
-  </div>
+    <div class="ticket__body">
+      <div class="ticket__tags">
+        <span class="tag tag--green">Taller</span>
+        <span class="tag">Realizado</span>
+      </div>
+      <h3 class="ticket__title"><a class="ticket__link" href="eventos/cbt-2026-12-03/">La tarjeta de Katya en un CBT de la zona</a></h3>
+      <ul class="ticket__meta" role="list">
+        <li><svg class="icon icon--clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg><span>Jueves 3 de diciembre de 2026</span></li>
+        <li><svg class="icon icon--map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span>CBT cercano a la Universidad Tecnológica Fidel Velázquez</span></li>
+      </ul>
+      <p class="ticket__excerpt">El jueves 3 de diciembre de 2026, estudiantes de un CBT de la zona terminaron un taller dedicado a Katya Echazarreta. El grupo conversó sobre su trayectoria y armó tarjetas desplegables con planetas de papel y luces LED.</p>
+      <p class="ticket__more">Más información <svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></p>
+    </div>
+  </article>
         </div>
       </div>
       <aside class="events__sample" aria-labelledby="sample-title">
@@ -529,38 +532,38 @@
     <h2 class="section-head__title" id="galeria-title">La memoria visual de cada actividad.</h2>
     <p class="section-head__lead">Las fotografías serán proporcionadas por las responsables y se publicarán solo con las autorizaciones correspondientes, especialmente cuando aparezcan menores de edad.</p>
   </header>
-      <div class="gallery__aside" data-reveal><button type="button" class="btn btn--pending btn--pending-light" disabled data-pending="Galería: página en preparación (fase VIS-04)."><span class="btn__label">Ver galería completa</span> <span class="btn__state"><svg class="icon icon--clock-3 btn__state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /><path d="M12 6v6h4" /></svg>Próximamente</span></button></div>
+      <div class="gallery__aside" data-reveal><a class="btn btn--secondary" href="galeria/"><span>Ver galería completa</span><svg class="icon icon--arrow-right btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a></div>
     </div>
-    <ul class="mosaic" role="list"><li class="mosaic__tile mosaic__tile--xl" data-reveal style="--d:0">
-        <figure class="placeholder placeholder--photo">
-          <div class="placeholder__inner"><svg class="icon icon--flask-conical placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></div>
-          <figcaption class="mosaic__caption"><span class="mosaic__label">Talleres</span><span class="mosaic__status">Fotografía pendiente</span></figcaption>
-        </figure>
-      </li><li class="mosaic__tile mosaic__tile--md" data-reveal style="--d:1">
-        <figure class="placeholder placeholder--photo">
-          <div class="placeholder__inner"><svg class="icon icon--calendar-days placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M8 13h.01" /><path d="M12 13h.01" /><path d="M16 13h.01" /><path d="M8 17h.01" /><path d="M12 17h.01" /><path d="M16 17h.01" /></svg></div>
-          <figcaption class="mosaic__caption"><span class="mosaic__label">Eventos</span><span class="mosaic__status">Fotografía pendiente</span></figcaption>
-        </figure>
-      </li><li class="mosaic__tile mosaic__tile--sm" data-reveal style="--d:2">
-        <figure class="placeholder placeholder--photo">
-          <div class="placeholder__inner"><svg class="icon icon--shapes placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z" /><rect x="3" y="14" width="7" height="7" rx="1" /><circle cx="17.5" cy="17.5" r="3.5" /></svg></div>
-          <figcaption class="mosaic__caption"><span class="mosaic__label">Actividades</span><span class="mosaic__status">Fotografía pendiente</span></figcaption>
-        </figure>
-      </li><li class="mosaic__tile mosaic__tile--sm" data-reveal style="--d:3">
-        <figure class="placeholder placeholder--photo">
-          <div class="placeholder__inner"><svg class="icon icon--school placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M18 4.933V21" /><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /><path d="M6 4.933V21" /><circle cx="12" cy="9" r="2" /></svg></div>
-          <figcaption class="mosaic__caption"><span class="mosaic__label">Visitas</span><span class="mosaic__status">Fotografía pendiente</span></figcaption>
-        </figure>
-      </li><li class="mosaic__tile mosaic__tile--wide" data-reveal style="--d:4">
-        <figure class="placeholder placeholder--photo">
-          <div class="placeholder__inner"><svg class="icon icon--presentation placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h20" /><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /><path d="m7 21 5-5 5 5" /></svg></div>
-          <figcaption class="mosaic__caption"><span class="mosaic__label">Participaciones</span><span class="mosaic__status">Fotografía pendiente</span></figcaption>
-        </figure>
-      </li><li class="mosaic__tile mosaic__tile--md" data-reveal style="--d:5">
-        <figure class="placeholder placeholder--photo">
-          <div class="placeholder__inner"><svg class="icon icon--rocket placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg></div>
-          <figcaption class="mosaic__caption"><span class="mosaic__label">Proyectos</span><span class="mosaic__status">Fotografía pendiente</span></figcaption>
-        </figure>
+    <ul class="mosaic mosaic--photos" role="list"><li class="mosaic__tile mosaic__tile--photo" data-reveal style="--d:0">
+        <a class="mosaic__link" href="galeria/#album-cbt-2026-12-03">
+          <img class="mosaic__img" src="assets/media/fotos/cbt-planetas-luz-roja-480.webp" srcset="assets/media/fotos/cbt-planetas-luz-roja-480.webp 480w, assets/media/fotos/cbt-planetas-luz-roja-960.webp 960w" sizes="(min-width: 1024px) 46vw, (min-width: 640px) 62vw, 92vw" width="960" height="720" alt="Tarjeta desplegable con un planeta azul de anillo amarillo y una luz roja encendida." loading="lazy" decoding="async">
+          <span class="mosaic__caption"><span class="mosaic__label">Taller en un CBT</span><span class="mosaic__status">Álbum · 5 fotos<svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
+        </a>
+      </li><li class="mosaic__tile mosaic__tile--photo" data-reveal style="--d:1">
+        <a class="mosaic__link" href="galeria/#album-prototipos-y-montaje">
+          <img class="mosaic__img" src="assets/media/fotos/tarjeta-foco-480.webp" srcset="assets/media/fotos/tarjeta-foco-480.webp 480w, assets/media/fotos/tarjeta-foco-960.webp 960w" sizes="(min-width: 1024px) 23vw, 33vw" width="960" height="960" alt="Dibujo geométrico azul con un foco amarillo en el centro." loading="lazy" decoding="async">
+          <span class="mosaic__caption"><span class="mosaic__label">Prototipos</span><span class="mosaic__status">Álbum · 5 fotos<svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
+        </a>
+      </li><li class="mosaic__tile mosaic__tile--photo" data-reveal style="--d:2">
+        <a class="mosaic__link" href="galeria/#album-talleres-anteriores">
+          <img class="mosaic__img" src="assets/media/fotos/archivo-calesitas-vista-480.webp" srcset="assets/media/fotos/archivo-calesitas-vista-480.webp 480w, assets/media/fotos/archivo-calesitas-vista-960.webp 960w" sizes="(min-width: 1024px) 23vw, 33vw" width="960" height="1279" alt="Calesita abierta sobre una mesa verde, con retratos y partes plegadas." loading="lazy" decoding="async">
+          <span class="mosaic__caption"><span class="mosaic__label">Talleres anteriores</span><span class="mosaic__status">Álbum · 7 fotos<svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
+        </a>
+      </li><li class="mosaic__tile mosaic__tile--photo" data-reveal style="--d:3">
+        <a class="mosaic__link" href="galeria/#album-preparacion-tarjeta-espacial">
+          <img class="mosaic__img" src="assets/media/fotos/materiales-colores-480.webp" srcset="assets/media/fotos/materiales-colores-480.webp 480w, assets/media/fotos/materiales-colores-960.webp 960w" sizes="(min-width: 1024px) 23vw, 33vw" width="960" height="1280" alt="Estuche de colores, tijeras y cinta sobre un fondo amarillo." loading="lazy" decoding="async">
+          <span class="mosaic__caption"><span class="mosaic__label">Materiales</span><span class="mosaic__status">Álbum · 8 fotos<svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
+        </a>
+      </li><li class="mosaic__tile mosaic__tile--photo" data-reveal style="--d:4">
+        <a class="mosaic__link" href="galeria/#album-ceb-9-28">
+          <img class="mosaic__img" src="assets/media/fotos/ceb-grupo-frente-480.webp" srcset="assets/media/fotos/ceb-grupo-frente-480.webp 480w, assets/media/fotos/ceb-grupo-frente-960.webp 960w" sizes="(min-width: 1024px) 46vw, 33vw" width="960" height="540" alt="Grupo de personas al frente del aula debajo del letrero de bienvenida." loading="lazy" decoding="async">
+          <span class="mosaic__caption"><span class="mosaic__label">CEB 9/28</span><span class="mosaic__status">Álbum · 2 fotos<svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
+        </a>
+      </li><li class="mosaic__tile mosaic__tile--photo" data-reveal style="--d:5">
+        <a class="mosaic__link" href="galeria/#album-otras-exploraciones">
+          <img class="mosaic__img" src="assets/media/fotos/archivo-mesa-exhibicion-480.webp" srcset="assets/media/fotos/archivo-mesa-exhibicion-480.webp 480w, assets/media/fotos/archivo-mesa-exhibicion-960.webp 960w" sizes="(min-width: 1024px) 46vw, 92vw" width="960" height="720" alt="Mesas exteriores con una fila de piezas decoradas." loading="lazy" decoding="async">
+          <span class="mosaic__caption"><span class="mosaic__label">Exploraciones</span><span class="mosaic__status">Álbum · 4 fotos<svg class="icon icon--arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
+        </a>
       </li></ul>
   </div>
 </section>
