@@ -421,3 +421,177 @@
 }
 
 .bio-context__ref-title .icon { width: 20px; height: 20px; }
+
+/* ---------- Inicio · Nosotras: pendiente declarado (NM-2026-12, vista previa) ---------- */
+.about__pending {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  padding: var(--space-3) var(--space-4);
+  border: 2px dashed var(--ink);
+  border-radius: var(--radius-md);
+  background: var(--pink-soft);
+  color: var(--text-subtle);
+  font-size: var(--fs-sm);
+}
+
+.about__pending .icon { flex: none; width: 18px; height: 18px; margin-top: 2px; }
+
+/* ---------- Talleres · Para escuelas: listas dentro de la ficha ---------- */
+.ws-facts__list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.ws-facts__note { margin: 0 0 var(--space-2); color: var(--text-subtle); }
+
+/* ---------- Inicio · Nosotras: «Las profesoras detrás de Dragonas» (vista previa) ---------- */
+.team {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+  background: var(--green-soft);
+  box-shadow: var(--shadow-hard);
+  /* Margen amplio: en Firefox el texto largo de Nosotras puede reacomodarse ~50 px tras el salto al ancla
+     (carga de fuentes); así el bloque nunca queda bajo el encabezado fijo. */
+  scroll-margin-top: 160px;
+}
+
+@media (max-width: 899.98px) {
+  .team { grid-template-columns: minmax(0, 1fr); padding: var(--space-5); }
+}
+
+.team__intro { display: grid; gap: var(--space-3); max-width: 62ch; }
+
+.team__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.team__eyebrow .icon { width: 18px; height: 18px; }
+.team__title { font-family: var(--font-display); font-size: var(--fs-xl, 1.6rem); font-weight: 800; line-height: 1.15; }
+
+.team__pending {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 2px dashed var(--ink);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--text-subtle);
+  font-size: var(--fs-sm);
+}
+
+.team__pending-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.team__pending-title .icon { width: 18px; height: 18px; }
+
+.team__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.team-card { display: grid; gap: var(--space-1); align-content: start; }
+.team-card__area { font-size: var(--fs-sm); font-weight: 600; }
+.team-card__text { color: var(--text-subtle); font-size: var(--fs-sm); }
+.team__note { display: flex; gap: var(--space-2); align-items: flex-start; color: var(--text-subtle); font-size: var(--fs-sm); }
+.team__note .icon { flex: none; width: 18px; height: 18px; margin-top: 2px; }
+.team-card { padding: var(--space-4); border: 2px solid var(--ink); border-radius: var(--radius-md); background: var(--white); }
+.team-card__role { color: var(--text-muted); font-size: var(--fs-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.team-card__name { font-family: var(--font-display); font-weight: 700; }
+
+/* Destinos de anclas: que el encabezado fijo no los tape. */
+#para-escuelas, #proceso, #equipo-taller { scroll-margin-top: 104px; }
+
+/* ---------- Recorrido (NM-2026-12-RECORRIDO) ---------- */
+.prog-schools__next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  align-items: center;
+  grid-column: 1 / -1;
+  margin-top: var(--space-5);
+}
+
+.contact__schools {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  margin-top: var(--space-3);
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.contact__schools .icon { flex: none; width: 20px; height: 20px; }
+.contact__schools:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.album__links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.album__foot { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); align-items: baseline; margin-top: var(--space-4); }
+#galeria-title { scroll-margin-top: 104px; }
+
+/* ---------- Correos de solicitud (NM-CONFIRMADOS, vista previa) ---------- */
+.req-channels {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.req-channels--plain { margin-top: 0; padding: 0; border: 0; background: none; }
+.req-channels__title { display: flex; align-items: center; gap: var(--space-2); font-weight: 700; }
+.req-channels__title .icon { flex: none; width: 18px; height: 18px; }
+.req-channels__list { display: grid; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+
+.req-channels__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: var(--brand-pink, currentColor);
+  text-underline-offset: 4px;
+}
+
+.req-channels__link:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.req-channels__note { color: var(--text-subtle); font-size: var(--fs-sm); }
+
+.ws-facts__p { margin: 0 0 var(--space-2); }
+.ws-facts__p:last-child { margin-bottom: 0; }
+.ws-facts__sub { margin: var(--space-3) 0 var(--space-1); font-weight: 700; }
+.ws-facts__sub:first-child { margin-top: 0; }
+
+.ws-facts__safety {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-left: 4px solid var(--brand-pink, #ea4184);
+  background: var(--pink-soft);
+  font-size: var(--fs-sm);
+}
+
+.ws-facts__safety .icon { flex: none; width: 18px; height: 18px; margin-top: 2px; }
+#como-solicitar { scroll-margin-top: 104px; }
