@@ -518,13 +518,49 @@
 #para-escuelas, #proceso, #equipo-taller { scroll-margin-top: 104px; }
 
 /* ---------- Recorrido (NM-2026-12-RECORRIDO) ---------- */
+.prog-schools__layout {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.prog-schools__layout .section-head {
+  margin-bottom: 0;
+}
+
+.ws-facts--schools {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 768px) {
+  .ws-facts--schools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.ws-facts--schools > div {
+  align-content: start;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.ws-facts--schools > :is([data-school="materiales"], [data-school="solicitud"]) {
+  grid-column: 1 / -1;
+  background: var(--green-mist);
+}
+
+.prog-schools__materials {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+
 .prog-schools__next {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-3) var(--space-5);
   align-items: center;
   grid-column: 1 / -1;
-  margin-top: var(--space-5);
 }
 
 .contact__schools {
