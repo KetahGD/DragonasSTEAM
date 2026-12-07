@@ -631,3 +631,25 @@
 
 .ws-facts__safety .icon { flex: none; width: 18px; height: 18px; margin-top: 2px; }
 #como-solicitar { scroll-margin-top: 104px; }
+
+/* ---------- Pulido de Talleres (2026-12-06, solo vista previa) ---------- */
+/* 1 · Materiales: foto grande junto a lo que lleva Dragonas. */
+.prog-ws-mats__grid { display: grid; gap: var(--space-5); align-items: start; margin-top: var(--space-5); }
+@media (min-width: 768px) { .prog-ws-mats__grid { grid-template-columns: minmax(0, 460px) minmax(0, 1fr); } }
+.prog-ws-mats__grid .photo--materials { max-width: 460px; margin: 0; }
+.prog-ws-mats__label { margin: 0 0 var(--space-2); font-family: var(--font-display); font-weight: 700; }
+.prog-ws-mats__side .prog-ws-mats__more { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-top: var(--space-4); }
+/* 2 · CTA final: enlace a los correos en lugar de repetirlos. */
+.prog-cta__extra { margin: var(--space-3) 0 0; }
+/* 3 · Meta futura: etiqueta arriba, texto a lo ancho. */
+.goal { grid-template-columns: minmax(0, 1fr); max-width: none; }
+.goal__kicker { display: flex; flex-wrap: wrap; white-space: normal; }
+/* 4 · Ritmo vertical más compacto en Talleres. */
+main:has(.prog-hero--talleres) > .section { padding-block: clamp(2.5rem, 1.6rem + 3.2vw, 4.5rem); }
+/* 5 · Para escuelas: solo «Quién aporta qué» y «Cómo solicitarlo» conservan recuadro. */
+.ws-facts--schools > div:not([data-school="materiales"], [data-school="solicitud"]) { padding: var(--space-3) 0 0; border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; }
+.ws-facts--schools > :is([data-school="materiales"], [data-school="solicitud"]) { border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+/* 6 · Menos aire entre la ondulación del hero y «Objetivo». */
+main:has(.prog-hero--talleres) > .prog-intro { padding-top: clamp(1.5rem, 1rem + 2vw, 3rem); }
+/* 8 · Año del boleto en una línea. */
+.prog-ticket__year { font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem); white-space: nowrap; }
